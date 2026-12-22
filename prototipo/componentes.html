@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Guía de componentes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+        <a class="enlace-nav enlace-nav-activo" href="componentes.html" aria-current="page">Componentes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <section class="panel">
+      <h1 class="titulo">Guía de componentes y estilos</h1>
+      <p class="subtitulo">
+        Catálogo visual de MediCitas, la plataforma de agendamiento de citas médicas y
+        administración clínica. Todas las pantallas se construyen con estas clases de
+        <code>styles.css</code>; la cabecera, la navegación y el pie se ven en esta misma página.
+      </p>
+
+      <div class="rejilla rejilla-guia">
+
+        <article class="tarjeta">
+          <h2 class="tarjeta-titulo">Colores · variables en :root</h2>
+          <ul class="muestras">
+            <li class="muestra">
+              <span class="muestra-color muestra-primario" aria-hidden="true"></span>
+              <code class="muestra-nombre">--color-primario</code>
+            </li>
+            <li class="muestra">
+              <span class="muestra-color muestra-acento" aria-hidden="true"></span>
+              <code class="muestra-nombre">--color-acento</code>
+            </li>
+            <li class="muestra">
+              <span class="muestra-color muestra-fondo" aria-hidden="true"></span>
+              <code class="muestra-nombre">--color-fondo</code>
+            </li>
+            <li class="muestra">
+              <span class="muestra-color muestra-exito" aria-hidden="true"></span>
+              <code class="muestra-nombre">--color-exito</code>
+            </li>
+            <li class="muestra">
+              <span class="muestra-color muestra-error" aria-hidden="true"></span>
+              <code class="muestra-nombre">--color-error</code>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tarjeta">
+          <h2 class="tarjeta-titulo">Botones · .boton</h2>
+          <div class="acciones">
+            <button class="boton" type="button">Principal</button>
+            <button class="boton boton-claro" type="button">Secundario</button>
+            <button class="boton boton-fuerte" type="button">Fuerte</button>
+            <button class="boton" type="button" disabled>Deshabilitado</button>
+          </div>
+          <p>Estados: reposo, hover, foco visible y deshabilitado.</p>
+          <p>Enlace de texto: <a class="enlace" href="mis-citas.html">Ver mis citas</a></p>
+        </article>
+
+        <article class="tarjeta">
+          <h2 class="tarjeta-titulo">Estados · .etiqueta-estado</h2>
+          <div class="acciones">
+            <span class="etiqueta-estado estado-programada">Programada</span>
+            <span class="etiqueta-estado estado-cancelada">Cancelada</span>
+            <span class="etiqueta-estado estado-cumplida">Cumplida</span>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <h2 class="tarjeta-titulo">Tarjeta · .tarjeta</h2>
+          <div class="dato">
+            <span class="dato-valor">12</span>
+            <span class="dato-etiqueta">Citas de hoy</span>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <h2 class="tarjeta-titulo">Campos de formulario · .campo</h2>
+          <form class="formulario" action="componentes.html" method="get">
+            <div class="fila-formulario">
+              <label class="etiqueta" for="demo-nombre">Nombre del paciente</label>
+              <input class="campo" id="demo-nombre" name="nombre" type="text" placeholder="Escriba el nombre">
+            </div>
+            <div class="fila-formulario">
+              <label class="etiqueta" for="demo-documento">Documento</label>
+              <input class="campo" id="demo-documento" name="documento" type="text" value="1020456789" readonly>
+            </div>
+            <div class="fila-formulario">
+              <label class="etiqueta" for="demo-correo">Correo electrónico</label>
+              <input class="campo campo-error" id="demo-correo" name="correo" type="email" value="correo-sin-arroba" aria-invalid="true" aria-describedby="demo-correo-error">
+              <p class="mensaje mensaje-error" id="demo-correo-error">Escriba un correo válido.</p>
+            </div>
+          </form>
+        </article>
+
+        <article class="tarjeta">
+          <h2 class="tarjeta-titulo">Tabla · .tabla</h2>
+          <div class="tabla-contenedor">
+            <table class="tabla">
+              <caption class="solo-lectores">Ejemplo de citas registradas</caption>
+              <thead>
+                <tr>
+                  <th scope="col">N.°</th>
+                  <th scope="col">Paciente</th>
+                  <th scope="col">Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#1021</td>
+                  <td>Laura Gómez</td>
+                  <td><span class="etiqueta-estado estado-programada">Programada</span></td>
+                </tr>
+                <tr>
+                  <td>#1022</td>
+                  <td>Carlos Ruiz</td>
+                  <td><span class="etiqueta-estado estado-cumplida">Cumplida</span></td>
+                </tr>
+                <tr>
+                  <td>#1023</td>
+                  <td>Ana Torres</td>
+                  <td><span class="etiqueta-estado estado-cancelada">Cancelada</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="tarjeta tarjeta-ancha">
+          <h2 class="tarjeta-titulo">Mensajes · .mensaje</h2>
+          <p class="mensaje">Información: la cita se confirmará cuando reciba el correo.</p>
+          <p class="mensaje mensaje-confirmacion">Cita agendada. Número de cita #1021.</p>
+          <p class="mensaje mensaje-error">Horario no disponible.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>MediCitas · Plataforma de agendamiento de citas y administración clínica</p>
+      <p>© 2026 MediCitas</p>
+    </div>
+  </footer>
+</body>
+</html>
