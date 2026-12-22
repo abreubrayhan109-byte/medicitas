@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Mis citas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor principal">
+    <section class="panel">
+      <h1 class="titulo">Mis citas</h1>
+      <p class="subtitulo">Consulte el estado de sus citas y realice cambios sobre ellas.</p>
+      <form class="formulario" action="mis-citas.html" method="get">
+        <div class="fila-formulario">
+          <label class="etiqueta" for="estado">Filtrar por estado</label>
+          <select class="campo" id="estado" name="estado">
+            <option value="todas">Todas</option>
+            <option value="programada">Programada</option>
+            <option value="cancelada">Cancelada</option>
+            <option value="cumplida">Cumplida</option>
+          </select>
+        </div>
+        <div class="acciones">
+          <button class="boton" type="submit">Aplicar filtro</button>
+          <a class="boton boton-claro" href="agendar-cita.html">Agendar cita</a>
+        </div>
+      </form>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Hora</th>
+              <th>Médico</th>
+              <th>Especialidad</th>
+              <th>Sede</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>30/11/2026</td>
+              <td>09:00</td>
+              <td>Dra. Pérez</td>
+              <td>Medicina general</td>
+              <td>Sede Centro</td>
+              <td><span class="etiqueta-estado">Programada</span></td>
+              <td>
+                <a class="enlace" href="cancelar-cita.html">Cancelar</a> ·
+                <a class="enlace" href="reprogramar-cita.html">Reprogramar</a>
+              </td>
+            </tr>
+            <tr>
+              <td>04/12/2026</td>
+              <td>10:00</td>
+              <td>Dr. Gómez</td>
+              <td>Odontología</td>
+              <td>Sede Norte</td>
+              <td><span class="etiqueta-estado">Programada</span></td>
+              <td>
+                <a class="enlace" href="cancelar-cita.html">Cancelar</a> ·
+                <a class="enlace" href="reprogramar-cita.html">Reprogramar</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="acciones">
+        <a class="boton boton-claro" href="inicio-paciente.html">Volver al menú</a>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">MediCitas · Prototipo en escala de grises</div>
+  </footer>
+</body>
+</html>
