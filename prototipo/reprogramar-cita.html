@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Reprogramar cita</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor principal">
+    <section class="panel">
+      <h1 class="titulo">Reprogramar cita</h1>
+      <p class="subtitulo">Modifique la fecha, la hora o el médico de la cita MC-2048.</p>
+      <form class="formulario" action="mis-citas.html" method="get">
+        <div class="fila-formulario">
+          <label class="etiqueta" for="fecha">Fecha actual</label>
+          <input class="campo" id="fecha" name="fecha" type="date" value="2026-11-30" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="hora">Hora actual</label>
+          <select class="campo" id="hora" name="hora" required>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+          </select>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="medico">Médico</label>
+          <select class="campo" id="medico" name="medico" required>
+            <option value="dra-perez">Dra. Pérez</option>
+            <option value="dr-gomez">Dr. Gómez</option>
+          </select>
+        </div>
+        <div class="acciones">
+          <button class="boton" type="submit">Guardar cambios</button>
+          <a class="boton boton-claro" href="mis-citas.html">Volver a mis citas</a>
+        </div>
+      </form>
+      <p class="mensaje mensaje-confirmacion">Cita reprogramada. Los datos actualizados aparecen en «Mis citas».</p>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">MediCitas · Prototipo en escala de grises</div>
+  </footer>
+</body>
+</html>

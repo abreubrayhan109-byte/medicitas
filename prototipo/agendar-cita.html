@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Agendar cita</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor principal">
+    <section class="panel">
+      <h1 class="titulo">Agendar cita</h1>
+      <p class="subtitulo">Seleccione la especialidad, el médico, la sede, la fecha y la hora.</p>
+      <form class="formulario" action="confirmacion-cita.html" method="get">
+        <div class="fila-formulario">
+          <label class="etiqueta" for="especialidad">Especialidad</label>
+          <select class="campo" id="especialidad" name="especialidad" required>
+            <option value="medicina-general">Medicina general</option>
+            <option value="odontologia">Odontología</option>
+            <option value="pediatria">Pediatría</option>
+          </select>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="medico">Médico</label>
+          <select class="campo" id="medico" name="medico" required>
+            <option value="dra-perez">Dra. Pérez</option>
+            <option value="dr-gomez">Dr. Gómez</option>
+          </select>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="sede">Sede</label>
+          <select class="campo" id="sede" name="sede" required>
+            <option value="centro">Sede Centro</option>
+            <option value="norte">Sede Norte</option>
+          </select>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="fecha">Fecha</label>
+          <input class="campo" id="fecha" name="fecha" type="date" value="2026-11-30" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="hora">Hora</label>
+          <select class="campo" id="hora" name="hora" required>
+            <option value="08:00">08:00</option>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+          </select>
+        </div>
+        <div class="acciones">
+          <button class="boton" type="submit">Confirmar cita</button>
+          <a class="boton boton-claro" href="inicio-paciente.html">Volver al menú</a>
+        </div>
+      </form>
+      <p class="mensaje mensaje-error">Horario no disponible. Seleccione otra hora para continuar.</p>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">MediCitas · Prototipo en escala de grises</div>
+  </footer>
+</body>
+</html>
