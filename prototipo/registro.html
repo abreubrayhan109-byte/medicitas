@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Registro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor principal">
+    <section class="panel">
+      <h1 class="titulo">Registro de paciente</h1>
+      <p class="subtitulo">Complete sus datos para crear una cuenta y agendar citas.</p>
+      <form class="formulario" action="login.html" method="get">
+        <div class="fila-formulario">
+          <label class="etiqueta" for="nombre">Nombre completo</label>
+          <input class="campo" id="nombre" name="nombre" type="text" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="documento">Número de documento</label>
+          <input class="campo" id="documento" name="documento" type="text" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="correo">Correo electrónico</label>
+          <input class="campo" id="correo" name="correo" type="email" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="telefono">Teléfono</label>
+          <input class="campo" id="telefono" name="telefono" type="tel" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="contrasena">Contraseña</label>
+          <input class="campo" id="contrasena" name="contrasena" type="password" required>
+        </div>
+        <div class="acciones">
+          <button class="boton" type="submit">Registrarme</button>
+          <a class="boton boton-claro" href="login.html">Volver al ingreso</a>
+        </div>
+      </form>
+      <p class="mensaje mensaje-error">Si un campo queda vacío o el correo ya está registrado, se muestra un error junto al campo.</p>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">MediCitas · Prototipo en escala de grises</div>
+  </footer>
+</body>
+</html>

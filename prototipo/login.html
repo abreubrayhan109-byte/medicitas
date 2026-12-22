@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Ingreso</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor principal">
+    <section class="panel">
+      <h1 class="titulo">Ingreso</h1>
+      <p class="subtitulo">Ingrese con su correo y contraseña para ver el menú de su rol.</p>
+      <form class="formulario" action="inicio-paciente.html" method="get">
+        <div class="fila-formulario">
+          <label class="etiqueta" for="correo">Correo electrónico</label>
+          <input class="campo" id="correo" name="correo" type="email" required>
+        </div>
+        <div class="fila-formulario">
+          <label class="etiqueta" for="contrasena">Contraseña</label>
+          <input class="campo" id="contrasena" name="contrasena" type="password" required>
+        </div>
+        <div class="acciones">
+          <button class="boton" type="submit">Ingresar</button>
+        </div>
+      </form>
+      <div class="seccion">
+        <p><a class="enlace" href="registro.html">Registrarme como paciente</a></p>
+        <p><a class="enlace" href="recuperar.html">¿Olvidó su contraseña?</a></p>
+        <p><a class="enlace" href="agenda-medico.html">Vista del médico</a> · <a class="enlace" href="citas-secretaria.html">Vista de la secretaría</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">MediCitas · Prototipo en escala de grises</div>
+  </footer>
+</body>
+</html>
