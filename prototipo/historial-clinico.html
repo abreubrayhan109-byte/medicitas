@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCitas - Historial clínico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenedor">
+      <strong class="marca">MediCitas</strong>
+      <nav class="barra-nav" aria-label="Navegación principal">
+        <a class="enlace-nav" href="login.html">Ingreso</a>
+        <a class="enlace-nav" href="inicio-paciente.html">Paciente</a>
+        <a class="enlace-nav" href="agenda-medico.html">Médico</a>
+        <a class="enlace-nav" href="citas-secretaria.html">Secretaría</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor principal">
+    <section class="panel">
+      <h1 class="titulo">Historial clínico</h1>
+      <p class="subtitulo">Paciente: Ana López · Documento: 1023456789</p>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Fecha de atención</th>
+              <th>Diagnóstico</th>
+              <th>Notas médicas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12/09/2026</td>
+              <td>Resfriado común</td>
+              <td>Reposo y manejo de síntomas por tres días.</td>
+            </tr>
+            <tr>
+              <td>05/06/2026</td>
+              <td>Control general</td>
+              <td>Sin hallazgos relevantes. Se indica control anual.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mensaje">Si el paciente no tiene registros, se muestra «El paciente no tiene historial registrado».</p>
+      <div class="acciones">
+        <a class="boton boton-claro" href="agenda-medico.html">Volver a mi agenda</a>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">MediCitas · Prototipo en escala de grises</div>
+  </footer>
+</body>
+</html>
